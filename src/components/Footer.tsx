@@ -14,7 +14,7 @@ const Footer = () => {
             <p className="max-w-2xl text-xl text-white/70">
               Simple beauty essentials for modern routines. Stay in touch for new drops, tutorials, and small notes from the brand.
             </p>
-            <div className="flex flex-wrap gap-6 text-xl text-white/80">
+            <div className="flex flex-wrap gap-6 lg:text-xl text-white/80">
               {navItems.map((item) => (
                 <a key={item} href={`#${item.toLowerCase()}`} className="hover:text-white transition-colors">
                   {item}

@@ -2,7 +2,7 @@ import React from 'react'
 import Button from './Button'
 import img1 from '../assets/glossier-blush.jpg'
 import img2 from '../assets/women-hero.jpg'
-import img3 from '../assets/banner-1.avif'
+import img3 from '../assets/banner.jpg'
 
 
 const BrandStory = () => {

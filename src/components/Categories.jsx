@@ -6,7 +6,7 @@ import img4 from '../assets/makeup.avif'
 
 const Categories = () => {
   return (
-    <div className="p-6 mx-auto lg:p-8 bg-white">
+    <div className="p-6 mx-auto lg:p-8 bg-white mt-10">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
             <div>
             <div className="overflow-hidden aspect-square">
@@ -16,8 +16,8 @@ const Categories = () => {
                     className="w-full h-full object-cover"
                 />
             </div>
-                <p className="mt-2 text-xl font-medium">
-                    Fargrance
+                <p className="mt-2 text-sm lg:text-xl font-medium">
+                    Fragrance
                 </p>
             </div>
             <div>
@@ -28,7 +28,7 @@ const Categories = () => {
                     className="w-full h-full object-cover"
                 />
             </div>
-                <p className="mt-2 text-xl font-medium">
+                <p className="mt-2 text-sm lg:text-xl font-medium">
                     Balm
                 </p>
             </div>
@@ -40,7 +40,7 @@ const Categories = () => {
                     className="w-full h-full object-cover"
                 />
             </div>
-                <p className="mt-2 text-xl font-medium">
+                <p className="mt-2 text-sm lg:text-xl font-medium">
                     Skincare
                 </p>
             </div>
@@ -52,7 +52,7 @@ const Categories = () => {
                     className="w-full h-full object-cover"
                 />
             </div>
-                <p className="mt-2 text-xl font-medium">
+                <p className="mt-2 text-sm lg:text-xl font-medium">
                     Makeup
                 </p>
             </div>
