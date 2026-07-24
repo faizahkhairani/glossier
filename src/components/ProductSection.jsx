@@ -1,11 +1,11 @@
 import React from 'react'
 import ProductCard from './ProductCard'
 import Button from './Button'
-import ProductOne from "../assets/product-1.avif"
-import ProductTwo from "../assets/product-2.avif"
-import ProductThree from "../assets/product-3.avif"
-import ProductFour from "../assets/product-4.avif"
-import ProductFive from "../assets/product-5.avif"
+import ProductOne from "../assets/product-1.jpg"
+import ProductTwo from "../assets/product-2.jpg"
+import ProductThree from "../assets/product-3.jpg"
+import ProductFour from "../assets/product-4.jpg"
+import ProductFive from "../assets/product-5.jpg"
 
 const products = [
   {

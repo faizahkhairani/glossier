@@ -1,8 +1,8 @@
 import React from 'react'
-import img2 from '../assets/balm.avif'
-import img1 from '../assets/fragrance.avif'
-import img3 from '../assets/skincare.avif'
-import img4 from '../assets/makeup.avif'
+import img2 from '../assets/balm.jpg'
+import img1 from '../assets/fragrance.jpg'
+import img3 from '../assets/skincare.jpg'
+import img4 from '../assets/makeup.jpg'
 
 const Categories = () => {
   return (
