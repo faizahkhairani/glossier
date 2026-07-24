@@ -1,0 +1,296 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", sans-serif;
+
+  --color-cream: #FDF0EE;
+  --color-blush: #F2C4BC;
+  --color-red: #C13030;
+  --color-red-dark: #9B2020;
+  --color-muted: #6B6B6B;
+  --color-dark: #1A1A1A;
+}
+
+
+/* Global */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream text-dark font-sans overflow-x-hidden;
+}
+
+
+/* Scroll reveal */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.6s cubic-bezier(.22,1,.36,1),
+    transform 0.6s cubic-bezier(.22,1,.36,1);
+}
+
+[data-reveal].visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+[data-reveal="left"] {
+  transform: translateX(-28px);
+}
+
+[data-reveal="left"].visible {
+  transform: translateX(0);
+}
+
+[data-reveal="right"] {
+  transform: translateX(28px);
+}
+
+[data-reveal="right"].visible {
+  transform: translateX(0);
+}
+
+[data-reveal="scale"] {
+  transform: scale(.95);
+}
+
+[data-reveal="scale"].visible {
+  transform: scale(1);
+}
+
+
+[data-delay="1"] { transition-delay: .08s; }
+[data-delay="2"] { transition-delay: .16s; }
+[data-delay="3"] { transition-delay: .24s; }
+[data-delay="4"] { transition-delay: .32s; }
+[data-delay="5"] { transition-delay: .40s; }
+[data-delay="6"] { transition-delay: .48s; }
+
+
+/* Nav */
+nav a {
+  transition: color .2s;
+}
+
+
+/* Mobile menu */
+#mobile-menu {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height .35s cubic-bezier(.22,1,.36,1);
+}
+
+#mobile-menu.open {
+  max-height: 320px;
+}
+
+
+/* Hero */
+.hero-section {
+  min-height: clamp(340px, 55vw, 600px);
+}
+
+.hero-brand {
+  font-size: clamp(2.8rem, 11vw, 8rem);
+  font-style: italic;
+  font-weight: 700;
+  color: var(--color-red);
+  line-height: .9;
+  letter-spacing: -.03em;
+}
+
+
+/* Eyebrow */
+.eyebrow {
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--color-red);
+}
+
+
+/* Button */
+.btn-red {
+  background: var(--color-red);
+  color: white;
+  font-weight: 600;
+  font-size: .85rem;
+  padding: .7rem 1.6rem;
+  border-radius: 999px;
+  display: inline-block;
+  transition: background .2s, transform .2s;
+  white-space: nowrap;
+}
+
+.btn-red:hover {
+  background: var(--color-red-dark);
+  transform: translateY(-2px);
+}
+
+
+.btn-outline {
+  border: 1.5px solid var(--color-red);
+  color: var(--color-red);
+  font-weight: 600;
+  font-size: .85rem;
+  padding: .65rem 1.6rem;
+  border-radius: 999px;
+  display: inline-block;
+  transition: all .2s;
+}
+
+.btn-outline:hover {
+  background: var(--color-red);
+  color:white;
+  transform: translateY(-2px);
+}
+
+
+/* Product card */
+.product-card {
+  background:white;
+  border-radius:14px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+}
+
+
+.card-img-wrap {
+  overflow:hidden;
+}
+
+.card-img-wrap > div {
+  transition: transform .45s cubic-bezier(.22,1,.36,1);
+}
+
+.product-card:hover .card-img-wrap > div {
+  transform:scale(1.05);
+}
+
+
+.card-lift {
+  transition:
+    transform .3s cubic-bezier(.22,1,.36,1),
+    box-shadow .3s cubic-bezier(.22,1,.36,1);
+}
+
+.card-lift:hover {
+  transform:translateY(-5px);
+  box-shadow:0 18px 36px rgba(0,0,0,.09);
+}
+
+
+/* Badge */
+.badge {
+  letter-spacing:.05em;
+  padding:.18rem .5rem;
+  border-radius:999px;
+}
+
+
+/* Tabs */
+.tab-btn {
+  padding:.3rem 1rem;
+  border-radius:999px;
+  font-size:.78rem;
+  font-weight:500;
+  transition:
+    background .2s,
+    color .2s;
+  cursor:pointer;
+  border:1px solid transparent;
+  white-space:nowrap;
+}
+
+.tab-btn.active,
+.tab-btn:hover {
+  background:var(--color-red);
+  color:white;
+}
+
+.tab-btn:not(.active) {
+  background:white;
+  border-color:#e0c8c4;
+  color:var(--color-dark);
+}
+
+
+/* Italic */
+.italic-serif {
+  font-style:italic;
+  font-weight:400;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Footer */
+footer a {
+  transition:opacity .2s;
+}
+
+footer a:hover {
+  opacity:.65;
+}
+
+
+/* Marquee */
+@keyframes marquee {
+  0% {
+    transform:translateX(0);
+  }
+
+  100% {
+    transform:translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display:flex;
+  width:max-content;
+  animation:marquee 20s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state:paused;
+}
+
+
+/* Hamburger */
+.ham span {
+  display:block;
+  width:22px;
+  height:2px;
+  background:var(--color-dark);
+  border-radius:2px;
+  transition:
+    transform .3s,
+    opacity .3s;
+}
+
+.ham.open span:nth-child(1) {
+  transform:translateY(6px) rotate(45deg);
+}
+
+.ham.open span:nth-child(2) {
+  opacity:0;
+}
+
+.ham.open span:nth-child(3) {
+  transform:translateY(-6px) rotate(-45deg);
+}
