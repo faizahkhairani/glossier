@@ -3,7 +3,8 @@
 A responsive e-commerce landing page inspired by Glossier's minimalist beauty branding. Built as a front-end practice project to sharpen UI implementation, layout precision, and component reusability.
 
 **Live Demo:** [glossier-eight.vercel.app](https://glossier-eight.vercel.app)
-**Screenshot:**
+
+# Screenshot UI
 <img width="1410" height="1000" alt="glossier-thumbnail" src="https://github.com/user-attachments/assets/a1db11ee-ec26-4619-b58f-2db44d0e5f6d" />
 
 
